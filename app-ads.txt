@@ -3,6 +3,8 @@ rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
 pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
 smartadserver.com, 4194-OB, RESELLER, 060d053dcf45cbf3
 smartadserver.com, 4194, RESELLER, 060d053dcf45cbf3
+sharethrough.com, 4194-OB, RESELLER, 060d053dcf45cbf3
+sharethrough.com, 4194, RESELLER, 060d053dcf45cbf3
 inmobi.com, 2935a0f5ac824f05afe40b22c282daca, DIRECT, 83e75a7ae333ca9d
 mintegral.com, 10003, RESELLER
 thunder-monetize.com, 3905806597, RESELLER
@@ -19,5 +21,3 @@ pubmatic.com, 156931, RESELLER, 5d62403b186f2ace
 algorix.co, 54190, RESELLER, 5b394c12fea27a1d
 bidmachine.io, 100, RESELLER
 vidazoo.com, 6ab4e4454da99de3c4d515c9, RESELLER, b6ada874b4d7d0b2
-sharethrough.com, 4194-OB, RESELLER, 060d053dcf45cbf3
-sharethrough.com, 4194, RESELLER, 060d053dcf45cbf3
